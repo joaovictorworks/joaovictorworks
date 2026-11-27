@@ -1,14 +1,37 @@
-## Hi there 👋
 
-Olá! Eu sou João Victor 👋
-Estudante de Desenvolvimento de Sistemas
-- 🐍 Conhecimentos em Python
-- 🌐 Desenvolvimento Web
-- 🗄️ SQL e bancos de dados
-- 🛠️ Git e GitHub
-- 📚 Atualmente estudando Java, POO e NoSQL
-- 🎯 Em busca da primeira oportunidade em TI
-Projetos: aplicações e exercícios práticos de desenvolvimento de software.
+# Hello Word, eu sou joaovictorworks! 👋
+
+🎓 Estudante de Técnico em Desenvolvimento de Sistemas.
+
+## 💻 Conhecimentos
+
+- Python (intermediário)
+- Desenvolvimento Web
+- HTML e CSS
+- SQL e bancos de dados relacionais
+- Git e GitHub
+
+## 📚 Atualmente estudando
+
+- Java
+- Programação Orientada a Objetos (POO)
+- Bancos de dados NoSQL
+
+## 🚀 Projetos
+
+- **Projetos Pequenos:** exercícios e aplicações desenvolvidos em Python.
+- **Cardápio Digital e Gerenciamento de Pedidos:** aplicação web desenvolvida com Python e Flask.
+
+## 🎯 Objetivo profissional
+
+Busco minha primeira oportunidade na área de TI,
+especialmente estágio ou uma oportunidade para desenvolver
+minhas habilidades e adquirir experiência prática.
+
+## 🔗 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-b58a26439/)
+- [GitHub](https://github.com/joaovictorworks)
 
 <!--
 **joaovictorworks/joaovictorworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

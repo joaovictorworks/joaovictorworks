@@ -32,7 +32,7 @@ minhas habilidades e adquirir experiência prática.
 
 - [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-b58a26439/)
 - [GitHub](https://github.com/joaovictorworks)
-- [whatsapp](+5587988735207)
+- [WhatsApp](https://wa.me/5587988735307)
 
 <!--
 **joaovictorworks/joaovictorworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

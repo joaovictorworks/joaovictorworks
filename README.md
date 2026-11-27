@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+Olá! Eu sou João Victor 👋
+Estudante de Desenvolvimento de Sistemas
+- 🐍 Conhecimentos em Python
+- 🌐 Desenvolvimento Web
+- 🗄️ SQL e bancos de dados
+- 🛠️ Git e GitHub
+- 📚 Atualmente estudando Java, POO e NoSQL
+- 🎯 Em busca da primeira oportunidade em TI
+Projetos: aplicações e exercícios práticos de desenvolvimento de software.
+
 <!--
 **joaovictorworks/joaovictorworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
